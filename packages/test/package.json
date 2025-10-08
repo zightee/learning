@@ -1,0 +1,9 @@
+{
+	"name": "@learning/test",
+	"version": "1.0.0",
+	"private": true,
+	"devDependencies": {
+		"eslint": "^9.37.0",
+		"typescript": "^5.9.3"
+	}
+}
