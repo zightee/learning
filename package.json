@@ -1,0 +1,10 @@
+{
+	"name": "learning",
+	"private": true,
+	"packageManager": "pnpm@10.18.1",
+	"devDependencies": {
+		"eslint": "^9.37.0",
+		"turbo": "^2.5.8",
+		"typescript": "^5.9.3"
+	}
+}
